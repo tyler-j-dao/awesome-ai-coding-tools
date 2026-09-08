@@ -228,6 +228,7 @@ Ideal for developers, teams, researchers, and tech enthusiasts looking to levera
 - **[Factory](https://factory.ai/)**: AI-powered software development platform automating repetitive coding tasks and accelerating development cycles.
 - **[Pythagora](https://pythagora.ai/)**: AI agent that builds applications through conversational interaction, handling frontend and backend development.
 - **[ax](https://github.com/Necmttn/ax)**: Local telemetry for coding agents.
+- **[YYLO](https://github.com/yylo-dev/yylo)**: Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries; each task runs in a dedicated branch/worktree and the merge queue owns risk-based review.
 
 ---
 
