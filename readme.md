@@ -105,6 +105,8 @@ Ideal for developers, teams, researchers, and tech enthusiasts looking to levera
 - **[Echo](https://echo.merit.systems/)**: Open-source Billing and Auth solution. Build AI apps and earn profit on every token your users generate with easy to use templates. 5 line change from the Vercel AI SDK. [#opensource](https://github.com/Merit-Systems/echo)
 - **[Agent FM](https://github.com/agentfm-ai/agent-fm)**: Local, open-source macOS app for listening to Claude Code and Codex agents as they work, with Global Mix, blocker alerts, and BYOK narration.
 
+- [Orkas](https://orkas.ai/?source=gh_tyler) – Open-source, local-first desktop AI workforce coordinated by a Commander through one chat. Coordinates local coding agents such as Claude Code and Codex.
+
 ---
 
 ## ✍️ AI Code Completion
