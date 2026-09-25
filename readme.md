@@ -228,6 +228,7 @@ Ideal for developers, teams, researchers, and tech enthusiasts looking to levera
 - **[Factory](https://factory.ai/)**: AI-powered software development platform automating repetitive coding tasks and accelerating development cycles.
 - **[Pythagora](https://pythagora.ai/)**: AI agent that builds applications through conversational interaction, handling frontend and backend development.
 - **[ax](https://github.com/Necmttn/ax)**: Local telemetry for coding agents.
+- **[Sillage](https://github.com/MarlBurroW/sillage)**: Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine (the official agent harnesses, without a terminal); persistent sessions, full-text search over every conversation, an IDE panel (file explorer, editor, diffs, terminal), and an installable PWA. Single Docker container, MIT.
 
 ---
 
